@@ -13,6 +13,7 @@
                 </div>
                 <div class="cv-footer-legal-integrated">
                     <span>© <?php echo esc_html(date('Y')); ?> Clínica Vocal Cristina Iglesias</span>
+                    <span>Registro Sanitario (RECESS) Nº 10106217</span>
                     <div class="cv-footer-legal-links">
                         <a href="<?php echo esc_url(home_url('/privacidad/')); ?>">Privacidad</a> · 
                         <a href="<?php echo esc_url(home_url('/aviso-legal/')); ?>">Aviso legal</a> · 

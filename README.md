@@ -20,6 +20,7 @@ Repositorio oficial y código fuente de producción del sitio web de **Clínica 
 * **Sede Navaconcejo:** Avenida de Extremadura, 117, 10613 Navaconcejo, Cáceres, España.
 * **Teléfono Cita Previa:** [+34 611 16 92 64](tel:+34611169264)
 * **Modalidades:** Consulta presencial en Plasencia y Navaconcejo, y terapia psicológica online.
+* **Registro Sanitario Oficial (RECESS):** Nº 10106217 (Junta de Extremadura) · Consulta de otros Profesionales Sanitarios · Denominación: *CLÍNICA VOCAL CRISTINA IGLESIAS*
 
 ---
 
